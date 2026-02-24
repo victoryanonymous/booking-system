@@ -1,0 +1,10 @@
+
+{
+  "name": "booking-system",
+  "version": "1.0.0",
+  "description": "Slot booking system assessment solution",
+  "main": "index.js",
+  "dependencies": {
+    "pg": "^8.11.0"
+  }
+}
